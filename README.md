@@ -1,6 +1,6 @@
 # CTF Write-ups
 
-Dokumentasi catatan teknis dan langkah penyelesaian latihan *Capture The Flag* (CTF) sebagai persiapan kompetisi keamanan siber.
+Dokumentasi catatan teknis dan langkah penyelesaian latihan *Capture The Flag* (CTF).
 
 ## Daftar Penyelesaian
 
